@@ -33,7 +33,7 @@ If the knight is at full health: an attack that would kill the knight reduces th
 
 # Lore # 
 
-Soldiers that survive the many battles of Mirage may find themselves promoted to the Knight unit. Knight's are given enchanted Ultra Armor, preventing them from being destroyed by any single attack. The Knight's journey is not so much greater than the Soldier's however, for it is expected that they may sacrifice themselves for a higher ranking army member.
+Soldiers that survive the many battles of Mirage may find themselves promoted to the Knight unit. Knight's are given enchanted Ultra Armor, preventing them from being destroyed by any single attack. The Knights journey is not so much greater than the Soldier's however, for it is expected that they may sacrifice themselves for a higher ranking army member.
 
 
 
