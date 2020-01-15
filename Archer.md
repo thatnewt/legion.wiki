@@ -31,6 +31,7 @@ If there is any enemy unit nearby, the archer cannot use any abilities.
 
 The archer is a terrible design created by a sick madman. The game would be much better if archers did not exist. Archers are only allowed to continue to be a part of the game, because they are wonderfully destroyed by Spies, and crushed by Barbarians quite easily. 
 
+As long as archers exist, thatnewt will try his very hardest to never design another ranged units, and will ask Will to nerf archers on every patch.
 
 
 
