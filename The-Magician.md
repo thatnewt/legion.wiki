@@ -1,6 +1,6 @@
 # Knight #
 
-The Magician is a tactical unit that cannot directly deal any damage, but instead manipulates other units on the board.
+The Magician is a tactical unit that cannot directly deal any damage, but instead manipulates other units on the board. While the magician is generally considered very strong throughout the game, late game there are general stronger actions to take instead of interacting with the magician. 
 
 ## Attributes ## 
 As of Patch 3.2 
