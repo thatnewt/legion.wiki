@@ -1,6 +1,6 @@
 # Knight #
 
-The Soldier is the simplest unit in Legion Mirage, and makes up the front line of the board's starting positions. The soldier is a low health unit, that functions primarily as an aggressor and attacker unit. The Soldier's abilities are all passive, simplifying the interactions the players have with the unit. 
+The Knight is a relatively simple unit that functions primarily as a defensive unit. Knights are considered strong through a majority of the game, but lower-end health total and limited movement makes them less effective in the late game. 
 
 ## Attributes ## 
 As of Patch 3.2 
