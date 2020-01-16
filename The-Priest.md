@@ -1,4 +1,4 @@
-# Knight #
+# Priest #
 
 The Priest functions primarily as a healing unit, that is strong at all stages of the damage. Like the Magician the Priest's abilities do not directly deal any damage. 
 
@@ -11,7 +11,7 @@ As of Patch 3.2
 
 ## Abilities ## 
 
-### Ability 1 : Defender ###
+### Ability 1 : Spell of Healing  ###
 
 Active Ability
 
