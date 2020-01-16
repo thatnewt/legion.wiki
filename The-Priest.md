@@ -1,6 +1,6 @@
 # Priest #
 
-The Priest functions primarily as a healing unit, that is strong at all stages of the damage. Like the Magician the Priest's abilities do not directly deal any damage. 
+The Priest functions primarily as a healing unit, that is strong at all stages of the damage. Like the Magician the Priest's abilities do not directly deal any damage. Priest increase in value rapidly as the game goes on, becoming one of the most valuable late game assets, where remaining units typically have high damage out put and sizable health pools.
 
 ## Attributes ## 
 As of Patch 3.2 
