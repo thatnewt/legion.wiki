@@ -4,4 +4,4 @@ Legion Mirage is a multiplayer strategy game that can be most simply expressed a
 
 Legion Mirage operates very similar to chess, except each piece has a few different abilities, and has their own unique health total.
 
-For more information please visit our Wikia legion-mirage.fandom.com
+For more information please visit our [Wikia ](https://legion-mirage.fandom.com/)
